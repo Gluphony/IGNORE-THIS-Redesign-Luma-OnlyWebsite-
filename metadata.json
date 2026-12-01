@@ -1,0 +1,8 @@
+{
+  "name": "LUMA — Music at Your Pace",
+  "description": "Discover music, build curated playlists, follow synced lyrics, and explore your personal listening profile on LUMA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
